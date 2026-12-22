@@ -43,7 +43,8 @@ A small free Windows app for the PC at the car. It lets your coder reach the BMW
 - **Nobody reaches the car until you press Allow**, and only one coder at a time. Stop ends it at once.
 - The app shows the VIN, how good the internet link is and, on most cars, the battery voltage.
 - **For reading and coding, not for flashing.** If the internet drops during a flash, a module can be left dead.
-- Keep the charger on and use a network cable instead of Wi-Fi if you can.
+- Keep the car on a charger and use a network cable instead of Wi-Fi if you can.
+- **Plug the laptop in and set Windows not to sleep.** On its own battery it can fall asleep and cut your coder off.
 - It sends nothing to us. The log stays on your PC: `%LOCALAPPDATA%\MAX Remote\log.txt`.
 - E-Sys, PSdZData and the VPN are not included.
 
