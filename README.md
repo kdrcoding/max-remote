@@ -50,7 +50,7 @@ A small free Windows app for the PC at the car. It lets your coder reach the BMW
 
 ## Help
 
-Something doesn't work? Send a screenshot and the log file to [@EsysMaxbot](https://t.me/EsysMaxbot) on Telegram.
+Something doesn't work? Send a screenshot and the log file to [@EsysMaxbot](https://t.me/EsysMaxbot) on Telegram. General questions: ask other users in our [Telegram group](https://t.me/Esysmaxchat).
 
 ## Do you code BMWs yourself?
 
