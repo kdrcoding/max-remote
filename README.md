@@ -4,29 +4,29 @@
 
 A small free Windows app for the PC at the car. It lets your coder reach the BMW on your ENET cable from anywhere, with their own E-Sys.
 
-**[Download MAX-Remote.exe](https://github.com/kdrcoding/max-remote/releases/latest/download/MAX-Remote.exe)** (about half a megabyte, Windows 11, nothing to install)
+**[Download MAX-Remote.exe](https://github.com/kdrcoding/max-remote/releases/latest/download/MAX-Remote.exe)** (version 1.1.0, about 0.6 MB, Windows 11, nothing to install)
 
 | | | |
 |---|---|---|
 | ![1. Send the address](images/step-1.png) | ![2. Press Allow](images/step-2.png) | ![3. Your coder works](images/step-3.png) |
 
-> **This is the first beta.** It passed our own tests with a simulated car, but it has not been used on a real car yet. Start with reading the car, and make a full backup before you code. Tell us how it went: [@EsysMaxbot](https://t.me/EsysMaxbot).
+> **This is a beta.** It passed our own tests with a simulated car, but it has not been used on a real car yet. Start with reading the car, and make a full backup before you code. Tell us how it went: [@EsysMaxbot](https://t.me/EsysMaxbot).
 
 ## Why MAX Remote
 
-![0.5 MB, 0.05 ms added per question, built in Rust, no ads, accounts or tracking](images/why.png)
+![0.6 MB, 0.05 ms added per question, built in Rust, no ads, accounts or tracking](images/why.png)
 
-- **Light.** The whole app is one file of about half a megabyte. Our older tool, KDR ENET, was 59 MB. There is nothing to install.
+- **Light.** The whole app is one file of about 0.6 MB. Our older tool, KDR ENET, was 59 MB. There is nothing to install.
 - **Fast.** It adds about 0.05 milliseconds to each question E-Sys asks the car. Your internet connection is hundreds of times slower than that, so you never feel the app.
 - **Written in Rust.** Rust makes small programs that start right away, and it rules out whole groups of memory bugs that crash other apps. There is no heavy framework underneath, only Windows itself.
-- **You stay in charge.** The coder can't reach the car until you press **Allow**, and **Stop** cuts the connection at once.
+- **You stay in charge.** The coder can't reach the car until you press **Allow**, and **Stop** ends it. While your coder is working, Stop asks once first.
 - **It tells you what is wrong.** No cable, no ignition, no VPN, a blocked firewall, a weak battery or a poor link: the window says so in plain words.
 - **It asks for little.** It needs administrator rights only if you let it open the firewall, and only for this one connection.
 
 ## At the car
 
 1. Plug the ENET cable into the car and the PC. Connect a battery charger and switch the ignition on.
-2. Start the VPN you share with your coder: Radmin VPN, Tailscale, ZeroTier or Hamachi.
+2. Start the VPN you share with your coder: Radmin VPN, Tailscale, ZeroTier or Hamachi. Is your coder in the same house? Then press **At home** in the app instead.
 3. Open `MAX-Remote.exe`. If it says the firewall blocks your coder, press **Open the firewall** and answer **Yes**.
 4. Press **Copy** and send the address to your coder.
 5. When the app asks, check the address with your coder and press **Allow**.
@@ -40,11 +40,14 @@ A small free Windows app for the PC at the car. It lets your coder reach the BMW
 
 ## Good to know
 
-- **Nobody reaches the car until you press Allow**, and only one coder at a time. Stop ends it at once.
+- **Nobody reaches the car until you press Allow**, and only one coder at a time.
+- If the car's network restarts during coding, your coder can go on when the same car is back within 5 minutes.
+- Used version 1.0.0? Save the new file over the old one and open that.
 - The app shows the VIN, how good the internet link is and, on most cars, the battery voltage.
 - **For reading and coding, not for flashing.** If the internet drops during a flash, a module can be left dead.
 - Keep the car on a charger and use a network cable instead of Wi-Fi if you can.
 - **Plug the laptop in and set Windows not to sleep.** On its own battery it can fall asleep and cut your coder off.
+- **A port opened in your router without a VPN does not work,** and that is on purpose: it would show your car to the whole internet.
 - It sends nothing to us. The log stays on your PC: `%LOCALAPPDATA%\MAX Remote\log.txt`.
 - E-Sys, PSdZData and the VPN are not included.
 
