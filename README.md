@@ -4,7 +4,7 @@
 
 A small free Windows app for the PC at the car. It lets your coder reach the BMW on your ENET cable from anywhere, with their own E-Sys.
 
-**[Download MAX-Remote.exe](https://github.com/kdrcoding/max-remote/releases/latest/download/MAX-Remote.exe)** (version 1.1.0, about 0.6 MB, Windows 11, nothing to install)
+**[Download MAX-Remote.exe](https://github.com/kdrcoding/max-remote/releases/latest/download/MAX-Remote.exe)** (version 1.2.0, about 0.6 MB, Windows 11, nothing to install)
 
 | | | |
 |---|---|---|
@@ -19,7 +19,7 @@ A small free Windows app for the PC at the car. It lets your coder reach the BMW
 - **Light.** The whole app is one file of about 0.6 MB. Our older tool, KDR ENET, was 59 MB. There is nothing to install.
 - **Fast.** It adds about 0.05 milliseconds to each question E-Sys asks the car. Your internet connection is hundreds of times slower than that, so you never feel the app.
 - **Written in Rust.** Rust makes small programs that start right away, and it rules out whole groups of memory bugs that crash other apps. There is no heavy framework underneath, only Windows itself.
-- **You stay in charge.** The coder can't reach the car until you press **Allow**, and **Stop** ends it. While your coder is working, Stop asks once first.
+- **You stay in charge.** A new coder can't reach the car until you press **Allow**, and **Stop** ends it. While your coder is working, Stop asks once first.
 - **It tells you what is wrong.** No cable, no ignition, no VPN, a blocked firewall, a weak battery or a poor link: the window says so in plain words.
 - **It asks for little.** It needs administrator rights only if you let it open the firewall, and only for this one connection.
 
@@ -32,17 +32,21 @@ A small free Windows app for the PC at the car. It lets your coder reach the BMW
 5. When the app asks, check the address with your coder and press **Allow**.
 6. Press **Stop** when the work is done.
 
+Same coder every time? After Allow, press **Always allow**. That coder then connects without a question while the app is open and not stopped. **Ask next time** takes it back. Press it only for somebody you know, on a VPN network with a password: the app knows your coder by the VPN address.
+
 ## For the coder
 
 1. In E-Sys, open the connection window and choose **Connection via gateway URL**.
 2. Paste the address, for example `tcp://26.1.2.3:6801`.
 3. Pick the target that fits the car and connect.
 
+Your tool has no box for an address and only searches for the car? Search once, wait until your customer presses **Allow**, then search again. This is new, works for F-series and most G-series cars, and needs a VPN that passes the search on. Some tools also talk to the head unit directly: MAX Remote does not pass that on.
+
 ## Good to know
 
-- **Nobody reaches the car until you press Allow**, and only one coder at a time.
+- **Nobody reaches the car until you press Allow**, except a coder you chose to always allow. Only one coder at a time.
 - If the car's network restarts during coding, your coder can go on when the same car is back within 5 minutes.
-- Used version 1.0.0? Save the new file over the old one and open that.
+- Used an older version? Save the new file over the old one and open that.
 - The app shows the VIN, how good the internet link is and, on most cars, the battery voltage.
 - **For reading and coding, not for flashing.** If the internet drops during a flash, a module can be left dead.
 - Keep the car on a charger and use a network cable instead of Wi-Fi if you can.
